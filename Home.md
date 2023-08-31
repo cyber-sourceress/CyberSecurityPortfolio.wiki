@@ -14,6 +14,7 @@ This is where I'll be hosting my Cyber Security projects, relevant snippets of c
 </tr>
 <tr>
 <td>
+
 [Resume](https://drive.google.com/file/d/1SHed5Wbjv-yNsIG5XhLiWUsMXoblYGyI/view?usp=sharing) 
 </td>
 <td>
